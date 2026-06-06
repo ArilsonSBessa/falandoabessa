@@ -87,9 +87,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace 'com.fortesbessa.meetStrangermobile'
+    namespace 'com.fortesbessa.falandoabessa'
     defaultConfig {
-        applicationId 'com.fortesbessa.meetStrangermobile'
+        applicationId 'com.fortesbessa.falandoabessa'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

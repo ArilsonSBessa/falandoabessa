@@ -4,7 +4,7 @@
     "slug": "falandoabessa",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/logo_bessa.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": false,
     "splash": {
@@ -18,7 +18,7 @@
     "android": {
       "package": "com.fortesbessa.falandoabessa",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/logo_bessa.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": false,

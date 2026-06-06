@@ -1,4 +1,4 @@
-package com.fortesbessa.meetStrangermobile
+package com.fortesbessa.falandoabessa
 
 import android.os.Build
 import android.os.Bundle
